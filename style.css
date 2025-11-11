@@ -1,0 +1,230 @@
+/* ======= Root Theme ======= */
+:root {
+    --bg: #121212;
+    --card-bg: #1e1e1e;
+    --text: #f1f1f1;
+    --accent: #3b82f6;
+    --border: #444;
+    --todo: #777;
+    --progress: #d1a954;
+    --done: #22c55e;
+}
+
+body.light {
+    --bg: #f7f7f7;
+    --card-bg: #fff;
+    --text: #222;
+    --accent: #2563eb;
+    --border: #ccc;
+    --todo: #999;
+    --progress: #f59e0b;
+    --done: #16a34a;
+}
+
+/* ======= General Layout ======= */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.theme-toggle {
+    background: transparent;
+    border: 2px solid var(--border);
+    color: var(--text);
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.theme-toggle:hover {
+    background: var(--border);
+}
+
+/* ======= Section Styling ======= */
+.sections-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.section {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.delete-section-btn {
+    background: transparent;
+    border: none;
+    color: var(--text);
+    font-size: 0.9rem;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.delete-section-btn:hover {
+    opacity: 1;
+}
+
+/* ======= Tasks Row ======= */
+.tasks-row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* ======= Task Card ======= */
+.task-card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 15px;
+    min-width: 220px;
+    max-width: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: background 0.3s;
+}
+
+.task-card h3 {
+    margin: 0 0 8px;
+    font-size: 1rem;
+}
+
+.task-card p {
+    margin: 0 0 8px;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.task-due {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    margin-bottom: 8px;
+}
+
+/* ======= Status Buttons ======= */
+.status-buttons {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.status-btn {
+    flex: 1;
+    padding: 6px;
+    border: 1px solid var(--text);
+    border-radius: 6px;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: all 0.2s;
+}
+
+.status-btn:hover {
+    opacity: 0.8;
+}
+
+.status-btn.active.todo {
+    background: var(--todo);
+    border-color: var(--todo);
+    color: #fff;
+}
+
+.status-btn.active.progress {
+    background: var(--progress);
+    border-color: var(--progress);
+    color: #fff;
+}
+
+.status-btn.active.done {
+    background: var(--done);
+    border-color: var(--done);
+    color: #fff;
+}
+
+/* ======= Edit/Delete Buttons ======= */
+.task-actions {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+}
+
+.task-actions button {
+    background: none;
+    border: none;
+    color: var(--accent);
+    cursor: pointer;
+}
+
+.task-actions button:hover {
+    text-decoration: underline;
+}
+
+/* ======= Add Task Card ======= */
+.add-task-card {
+    border: 2px dashed var(--border);
+    background: transparent;
+    color: var(--text);
+    font-size: 0.9rem;
+    border-radius: 10px;
+    min-width: 220px;
+    max-width: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.add-task-card:hover {
+    background: var(--border);
+}
+
+/* ======= Add Section Button ======= */
+.add-section-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.add-section-btn {
+    padding: 10px 20px;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.add-section-btn:hover {
+    opacity: 0.9;
+}
